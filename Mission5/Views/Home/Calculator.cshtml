@@ -1,0 +1,39 @@
+﻿@{
+    ViewBag.Title = "Tutoring Calculator";
+}
+
+<h2>Tutoring Cost Calculator</h2>
+
+<div>
+    <label>Number of hours needed:</label><br />
+    <input type="number" id="hours" min="1" />
+    <span id="error" style="color:red;"></span>
+</div>
+
+<br />
+
+<div>
+    <label>Hourly Rate ($):</label><br />
+    <input type="text" id="rate" value="15" readonly />
+</div>
+
+<br />
+
+<div>
+    <button id="calculateBtn">Calculate Total</button>
+</div>
+
+<br />
+
+<div>
+    <label>Total Cost ($):</label><br />
+    <input type="text" id="total" readonly />
+</div>
+
+<br />
+
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="~/Scripts/calculator.js"></script>
+}
